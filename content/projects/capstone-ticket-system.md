@@ -1,6 +1,6 @@
 ---
 title: Capstone Ticket System
-order: 2
+order: 3
 ini: TS
 shape: arch
 tone: rose

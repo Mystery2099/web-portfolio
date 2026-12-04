@@ -1,6 +1,6 @@
 ---
 title: Colorful Diamonds
-order: 7
+order: 8
 ini: CD
 shape: flower
 tone: lav

@@ -1,6 +1,6 @@
 ---
 title: D&D 5e Spellbook
-order: 6
+order: 7
 ini: D&D
 shape: sunny
 tone: rose

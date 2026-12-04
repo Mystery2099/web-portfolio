@@ -1,6 +1,6 @@
 ---
 title: AlfredGO
-order: 4
+order: 5
 ini: AG
 shape: arch
 tone: teal
