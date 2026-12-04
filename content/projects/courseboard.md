@@ -51,12 +51,12 @@ diagram:
     note: Sessions, permissions, live updates
   middle:
     - name: http api
-      note: JSON routes for any client
+      note: HTTP endpoints for clients
     - name: server pages
       note: Call services directly
   bottom:
     name: mongodb atlas
-    note: Through shared services and repositories
+    note: Indexes, text search, aggregations
 ---
 
 Courseboard is a course discussion platform I'm building for my NoSQL Database Lab in Applied Database Management. Students record which courses they've taken or plan to take, ask questions, start discussions, and leave structured reviews, all organized around one space per course. Discord inspired some of the navigation, but I wanted the course information to stay useful even when nobody's actively chatting. It isn't finished yet, but it's the project I'm proudest of right now.
