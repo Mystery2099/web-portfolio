@@ -22,7 +22,7 @@ status: In active development, hosted on Render
 links:
   - label: Live site
     href: https://courseboard.mathewtech.us
-    caption: Invite-only, so get in touch for an invite link
+    caption: Invitation required
 
 screenshots:
   - src: /projects/courseboard/question-accepted-answer.png
@@ -45,18 +45,18 @@ stackGroups:
   Testing & ops: [Vitest, Playwright, GitHub Actions, Render]
 
 diagram:
-  label: "Diagram: SvelteKit pages and an HTTP API share the same application services, which use MongoDB for data and Socket.IO to push live updates"
+  label: "Diagram: the SvelteKit app serves both an HTTP API and server-rendered pages, which reach MongoDB Atlas through the same application services"
   top:
     name: sveltekit app
-    note: Pages, HTTP API, permissions
+    note: Sessions, permissions, live updates
   middle:
-    - name: services
-      note: Business rules, validation
-    - name: socket.io
-      note: Live posts, replies, reactions
+    - name: http api
+      note: JSON routes for any client
+    - name: server pages
+      note: Call services directly
   bottom:
     name: mongodb atlas
-    note: Indexes, text search, aggregations
+    note: Through shared services and repositories
 ---
 
 Courseboard is a course discussion platform I'm building for my NoSQL Database Lab in Applied Database Management. Students record which courses they've taken or plan to take, ask questions, start discussions, and leave structured reviews, all organized around one space per course. Discord inspired some of the navigation, but I wanted the course information to stay useful even when nobody's actively chatting. It isn't finished yet, but it's the project I'm proudest of right now.
@@ -72,7 +72,7 @@ The live site is invite-only, so the course content isn't public. If you'd like 
 - One structured review per person per course, with workload, term, and whether they'd take it again, and course statistics from published reviews
 - Course and post search, and people filtering that never matches on hidden history
 - Live updates over WebSockets for new posts, replies, reviews, reactions, mentions, and locked threads
-- Safe Markdown, link previews, draft recovery, and up to two images per post stored in a private Cloudflare R2 bucket
+- Safe Markdown, link previews, draft recovery, and up to two images per question, discussion, or reply, stored in a private Cloudflare R2 bucket
 - Course moderators who can lock threads and remove posts, and administrators with a moderation log
 - English and Spanish, keyboard shortcuts, and light and dark themes
 
@@ -96,4 +96,4 @@ Everything had to run without a payment method on file. That meant MongoDB Atlas
 
 ## Status
 
-Courseboard is in active development and hosted at courseboard.mathewtech.us. The core course workflow works, including invitations, academic history, discussions, reviews, search, moderation, and live updates. Linting, type checks, server tests, and the build run in GitHub Actions, and Render only deploys after they pass. Images on reviews and content reports are still planned.
+Courseboard is in active development and hosted at courseboard.mathewtech.us. The core course workflow works, including invitations, academic history, discussions, reviews, search, moderation, and live updates. Linting, type checks, server tests, and the build run in GitHub Actions, and Render only deploys after they pass. Images on reviews are still planned, and content reports are written up for a production version rather than built.
