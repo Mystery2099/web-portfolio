@@ -7,6 +7,7 @@
 	import Gem from '@lucide/svelte/icons/gem';
 	import Download from '@lucide/svelte/icons/download';
 	import Ticket from '@lucide/svelte/icons/ticket';
+	import MessagesSquare from '@lucide/svelte/icons/messages-square';
 	import type { Project } from '#lib/data/projects.ts';
 
 	let { glyph, class: className = 'icon', style = '' }: { glyph: Project['glyph']; class?: string; style?: string } =
@@ -20,7 +21,8 @@
 		book: BookOpen,
 		gem: Gem,
 		download: Download,
-		ticket: Ticket
+		ticket: Ticket,
+		messages: MessagesSquare
 	};
 	const Icon = $derived(icons[glyph]);
 </script>

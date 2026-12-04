@@ -1,6 +1,6 @@
 ---
 title: HappyCMS
-order: 5
+order: 6
 ini: HC
 shape: flower
 tone: lav
